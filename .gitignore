@@ -26,6 +26,5 @@ pnpm-debug.log*
 # Other
 .vscode
 .jampack
-package-lock.json
 raw-images
 raw-videos
